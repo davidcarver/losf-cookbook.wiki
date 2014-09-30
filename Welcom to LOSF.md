@@ -1,1 +1,1 @@
-LOSF is extremely fast, ruthlessly simple in some ways, and unapologetically complex in other ways. 
+LOSF is extremely fast, ruthlessly simple, and scalable. 
