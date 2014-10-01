@@ -1,6 +1,6 @@
 Forget everything you know about configuration management systems. 
 * LosF has no daemon
-* LosF does not transfer files
+* LosF does not transfer files to remote hosts
 * LosF has no domain specific language
 * LosF does not have templates or dynamic files
 * LosF expects and integrates heavily with Cobbler 
