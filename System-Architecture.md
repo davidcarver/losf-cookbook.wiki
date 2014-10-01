@@ -5,6 +5,7 @@ Forget everything you know about configuration management systems.
 * LosF does not have templates or dynamic files
 * LosF expects and integrates heavily with Cobbler 
 
+LosF is a collection of scripts. These scripts run from a network directory mounted on the system where changes are to be applied. These scripts modify files on the system by either replacing or appending, modify Cobbler's configuration , and othe
 The standard best practice
 
 ![simple diagram](https://raw.githubusercontent.com/hilmiller/losf-cookbook/master/losf_dia_simple.png)
