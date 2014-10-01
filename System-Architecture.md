@@ -6,6 +6,7 @@ Forget everything you know about configuration management systems.
 * LosF expects and integrates heavily with Cobbler 
 
 The standard best practice
+
 ![simple diagram](https://raw.githubusercontent.com/hilmiller/losf-cookbook/master/losf_dia_simple.png)
 
 
