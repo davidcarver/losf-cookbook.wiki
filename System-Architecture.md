@@ -22,3 +22,5 @@ Bare Metal Provisioning
 
 LosF
 Cobbler
+
+show example config files and what you should do, like ips.cluster and /etc/hosts update manually etc
