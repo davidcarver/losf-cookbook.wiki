@@ -14,7 +14,7 @@ These scripts run from a network directory mounted on the local host where chang
 * Modify files by replacing or appending
 * Add packages from a repository or from a local directory
 * Modify Cobbler's configuration and keep track of hosts
-* Run IPMI commands  
+* Run IPMI commands to manage hosts
 
 
 
