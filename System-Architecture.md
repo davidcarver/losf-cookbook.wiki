@@ -5,9 +5,15 @@ Forget everything you know about configuration management systems.
 * LosF does not have templates or dynamic files
 * LosF expects and integrates heavily with Cobbler 
 
-LosF is a collection of scripts. These scripts run from a network directory mounted on the local host where changes are to be applied. These scripts modify files on the system by replacing or appending, add packages through the yum package manager or "rpm -ivh --force" from a local directory, modify Cobbler's configuration by wrapping cobbler commands in losf utilities, and running IPMI commands. 
-
 ![simple diagram](https://raw.githubusercontent.com/hilmiller/losf-cookbook/master/losf_dia_simple.png)
+
+LosF is a collection of scripts. These scripts run from a network directory mounted on the local host where changes are to be applied. These scripts are capable of doing common configuration management tasks.
+* Modify files by replacing or appending
+* Add packages from a repository or from a local directory
+* Modify Cobbler's configuration and keep track of hosts
+* Run IPMI commands  
+
+
 
 
 LosF
