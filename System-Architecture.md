@@ -1,4 +1,4 @@
-### Forget what know about configuration management
+### Forget what you know about other systems
 * LosF has no daemon
 * LosF does not transfer files to remote hosts
 * LosF has no domain specific language
