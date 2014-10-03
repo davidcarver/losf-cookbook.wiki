@@ -3,9 +3,6 @@
   * [System Architecture](https://github.com/hilmiller/learn-losf/wiki/System-Architecture)
   * [Initial Install](https://github.com/hilmiller/learn-losf/wiki)
   * [Version Control](https://github.com/hilmiller/learn-losf/wiki)
-  * [Helper Scripts](https://github.com/hilmiller/learn-losf/wiki)
-
-
   * [Node management](https://github.com/hilmiller/learn-losf/wiki)
     * [Parallel ssh](https://github.com/hilmiller/learn-losf/wiki)
     * [Add a node](https://github.com/hilmiller/learn-losf/wiki)
