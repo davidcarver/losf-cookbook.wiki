@@ -2,7 +2,7 @@
 
 > "It does less, that's the magic." - Myself in the future
 
-One size fits one. LosF is not the most flexible, it is the most focused. etc
+LosF is not the most flexible, it is the most focused. LosF is not one size fits all, it is one size fits one.
 
 You will not be having a complex dependency tree of actions and objects working together like the finest swiss mechanical watch. LosF is more like a sledge hammer.
 
