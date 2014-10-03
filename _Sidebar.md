@@ -18,4 +18,4 @@
     * [Delete a file](https://github.com/hilmiller/learn-losf/wiki)
     * [Start or stop a service](https://github.com/hilmiller/learn-losf/wiki)
     * [Install repository rpm](https://github.com/hilmiller/learn-losf/wiki)
-    * [Install an rpm from local file](https://github.com/hilmiller/learn-losf/wiki)
+    * [Install local rpm](https://github.com/hilmiller/learn-losf/wiki)
