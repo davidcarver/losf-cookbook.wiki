@@ -1,7 +1,12 @@
   * [Home](https://github.com/hilmiller/learn-losf/wiki)
   * [Why choose LosF](https://github.com/hilmiller/losf-cookbook/wiki/Why-choose-LosF)
   * [System Architecture](https://github.com/hilmiller/learn-losf/wiki/System-Architecture)
-  * [Initial Install](https://github.com/hilmiller/learn-losf/wiki)
+
+  * [LosF Installation](https://github.com/hilmiller/learn-losf/wiki)
+    * [Quick Install](https://github.com/hilmiller/learn-losf/wiki)
+    * [System Topology](https://github.com/hilmiller/learn-losf/wiki)
+    * [Kickstart Considerations](https://github.com/hilmiller/learn-losf/wiki)
+    * [Cobbler Integration](https://github.com/hilmiller/learn-losf/wiki)
   * [Version Control](https://github.com/hilmiller/learn-losf/wiki)
   * [Node management](https://github.com/hilmiller/learn-losf/wiki)
     * [Parallel ssh](https://github.com/hilmiller/learn-losf/wiki)
