@@ -1,4 +1,4 @@
-> "Does the world need one more configuration management system? What does LosF do better than CFEngine, BCFG2, Puppet, SaltStack, Ansible, and Chef?" - Myself in the past
+> "Does the world really need one more configuration management system? What does LosF do better than CFEngine, BCFG2, Puppet, SaltStack, Ansible, and Chef?" - Myself in the past
 
 > "It does less, that's the magic." - Myself in the future
 
