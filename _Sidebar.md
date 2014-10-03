@@ -6,7 +6,7 @@
     * [System Topology](https://github.com/hilmiller/learn-losf/wiki)
     * [Kickstart Considerations](https://github.com/hilmiller/learn-losf/wiki)
     * [Cobbler Integration](https://github.com/hilmiller/learn-losf/wiki)
-  * [Version Control](https://github.com/hilmiller/learn-losf/wiki)
+    * [Version Control](https://github.com/hilmiller/learn-losf/wiki)
   * [Node management](https://github.com/hilmiller/learn-losf/wiki)
     * [Parallel ssh](https://github.com/hilmiller/learn-losf/wiki)
     * [Add a node](https://github.com/hilmiller/learn-losf/wiki)
