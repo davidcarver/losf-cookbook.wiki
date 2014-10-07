@@ -97,9 +97,41 @@ root@scout16.rustler]# ibstat | tail -n 20
                 Link layer: InfiniBand
 ```
 
+Configure the interface network script with your desired ipv4 settings
+```
+[root@scout16.rustler]# pwd
+/etc/sysconfig/network-scripts
+[root@scout16.rustler]# cat ifcfg-ib0 
+DEVICE="ib0"
+BOOTPROTO="none"
+DHCP_HOSTNAME="scout16.rustler.tacc.utexas.edu"
+HWADDR="80:00:00:48:FE:80:00:00:00:00:00:00:F4:52:14:03:00:7B:DE:A1"
+NM_CONTROLLED="no"
+ONBOOT="yes"
+#TYPE="InfiniBand"
+TYPE="Ethernet"
+UUID="ddb1a567-2ccb-49ee-abeb-69318420d7fc"
+MTU="1500"
+IPADDR="192.168.99.99"
+NETMASK="255.255.255.0"
+```
 
+Bring up the interface
+```
+[root@scout16.rustler]# ifup ib0
+```
 
-Let's use cobbler for PXE boot
+Verify we have IP on the IB interface
+```
+[root@scout16.rustler]# ip addr show ib0
+6: ib0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP qlen 256
+    link/infiniband 80:00:00:48:fe:80:00:00:00:00:00:00:f4:52:14:03:00:7b:de:a1 brd 00:ff:ff:ff:ff:12:40:1b:ff:ff:00:00:00:00:00:00:ff:ff:ff:ff
+    inet 192.168.99.99/24 brd 192.168.99.255 scope global ib0
+    inet6 fe80::f652:1403:7b:dea1/64 scope link 
+       valid_lft forever preferred_lft forever
+```
+
+Let's use cobbler to get the PXE boot services up and running
 ```
 yum -y install cobbler httpd wget bind dhcp
 ```
