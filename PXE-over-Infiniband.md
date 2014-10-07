@@ -18,8 +18,8 @@ Make the driver for IP over IB load every time by making this file.
 ```
 [root@scout16.rustler]# pwd
 /etc/sysconfig/modules
-[root@scout16.rustler]# vim ib_ipoib.modules
-[root@scout16.rustler]# chmod +x ib_ipoib.modules 
+[root@scout16.rustler]# vim ib.modules
+[root@scout16.rustler]# chmod +x ib.modules 
 [root@scout16.rustler]# cat ib.modules 
 #!/bin/bash
 
