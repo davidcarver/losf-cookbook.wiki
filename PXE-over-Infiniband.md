@@ -1,6 +1,6 @@
 What if, F12 pxe boot... turn of ipv4 dhcp, and it fails ove to the ib one?
 
-Netbooting over Infiniband is accomplished through Mellanox's FlexBoot. There may be other ways to pass a PXE rom to an infiniband card, but this is the past of least resistance at the moment.
+Netbooting over Infiniband is accomplished through Mellanox's FlexBoot. There may be other ways to pass a PXE rom to an infiniband card, but this is the path of least resistance at the moment.
 ```
 For an InfiniBand port, Mellanox FlexBoot implements a network driver with IP over IB 
 acting as the transport layer. IP over IB is part of the Mellanox OFED for Linux software 
