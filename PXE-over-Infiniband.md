@@ -11,7 +11,7 @@ For detailed information on Mellanox FlexBoot see Mellanox FlexBoot User Manual
 
 Get your infiniband drivers installed. You probably want to reboot after installing these packages.
 ```
-yum -y install libmlx4 libmthca
+yum -y install libmlx4 libmthca ibutils infiniband-diags
 ```
 
 Make the driver for IP over IB load every time by making this file.
