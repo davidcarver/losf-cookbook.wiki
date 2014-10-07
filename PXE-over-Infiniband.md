@@ -40,7 +40,30 @@ At this point, after a reboot or manually adding the kernel module, your IB inte
     link/infiniband 80:00:00:49:fe:80:00:00:00:00:00:00:f4:52:14:03:00:7b:de:a2 brd 00:ff:ff:ff:ff:12:40:1b:ff:ff:00:00:00:00:00:00:ff:ff:ff:ff
 ```
 
-
+Let's find which ib interface has something plugged into it, look for "LinkUp"
+```
+[root@scout15.rustler]# ibstat | tail -n 20
+        Port 1:
+                State: Initializing
+                Physical state: LinkUp
+                Rate: 56
+                Base lid: 0
+                LMC: 0
+                SM lid: 0
+                Capability mask: 0x02514868
+                Port GUID: 0xf4521403007c2d51
+                Link layer: InfiniBand
+        Port 2:
+                State: Down
+                Physical state: Disabled
+                Rate: 10
+                Base lid: 0
+                LMC: 0
+                SM lid: 0
+                Capability mask: 0x02514868
+                Port GUID: 0xf4521403007c2d52
+                Link layer: InfiniBand
+```
 
 
 
