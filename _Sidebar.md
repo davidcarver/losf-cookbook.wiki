@@ -3,7 +3,7 @@
   * [System Architecture](https://github.com/hilmiller/learn-losf/wiki/System-Architecture)
   * [LosF Installation](https://github.com/hilmiller/learn-losf/wiki)
     * [Quick Install](https://github.com/hilmiller/losf-cookbook/wiki/Quick-Install)
-    * [PXE over Infiniband](https://github.com/hilmiller/learn-losf/wiki)
+    * [PXE over Infiniband](https://github.com/hilmiller/losf-cookbook/wiki/PXE-over-Infiniband)
     * [IPMI Configuration](https://github.com/hilmiller/learn-losf/wiki)
     * [System Topology](https://github.com/hilmiller/learn-losf/wiki)
     * [Kickstart Customization](https://github.com/hilmiller/learn-losf/wiki)
