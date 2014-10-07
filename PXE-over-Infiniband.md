@@ -13,7 +13,7 @@ Get your infiniband drivers installed. You probably want to reboot after install
 yum -y install libmlx4 libmthca
 ```
 
-Make the driver for IP over IB load every time
+Make the driver for IP over IB load every time by making this file.
 ```
 [root@scout16.rustler]# pwd
 /etc/sysconfig/modules
@@ -25,8 +25,22 @@ Make the driver for IP over IB load every time
 modprobe ib_ipoib 2>&1
 ```
 
+At this point, after a reboot or manually adding the kernel module, your IB interfaces should show up.
+```
+[root@scout16.rustler]# ip link show | grep ib 
+6: ib0: <BROADCAST,MULTICAST> mtu 4092 qdisc noop state DOWN qlen 256
+    link/infiniband 80:00:00:48:fe:80:00:00:00:00:00:00:f4:52:14:03:00:7b:de:a1 brd 00:ff:ff:ff:ff:12:40:1b:ff:ff:00:00:00:00:00:00:ff:ff:ff:ff
+7: ib1: <BROADCAST,MULTICAST> mtu 4092 qdisc noop state DOWN qlen 256
+    link/infiniband 80:00:00:49:fe:80:00:00:00:00:00:00:f4:52:14:03:00:7b:de:a2 brd 00:ff:ff:ff:ff:12:40:1b:ff:ff:00:00:00:00:00:00:ff:ff:ff:ff
+```
+
+
+
+
+
 Let's use cobbler for PXE boot
 ```
 yum -y install cobbler httpd wget bind dhcp
 ```
+
 
