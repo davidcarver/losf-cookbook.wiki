@@ -20,9 +20,14 @@ Make the driver for IP over IB load every time by making this file.
 /etc/sysconfig/modules
 [root@scout16.rustler]# vim ib_ipoib.modules
 [root@scout16.rustler]# chmod +x ib_ipoib.modules 
-[root@scout16.rustler]# cat ib_ipoib.modules 
+[root@scout16.rustler]# cat ib.modules 
 #!/bin/bash
 
+# Common modules
+modprobe rdma_ucm 2>&1
+modprobe ib_umad 2>&1
+modprobe ib_uverbs 2>&1
+# IP over IB
 modprobe ib_ipoib 2>&1
 ```
 
