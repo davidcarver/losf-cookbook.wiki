@@ -40,7 +40,7 @@ At this point, after a reboot or manually adding the kernel module, your IB inte
     link/infiniband 80:00:00:49:fe:80:00:00:00:00:00:00:f4:52:14:03:00:7b:de:a2 brd 00:ff:ff:ff:ff:12:40:1b:ff:ff:00:00:00:00:00:00:ff:ff:ff:ff
 ```
 
-Let's find which ib interface has something plugged into it, look for "LinkUp"
+Let's find which ib interface has something plugged into it, look for "LinkUp". Notice that the "ip" command didn't know the state was up, but this utility does.
 ```
 [root@scout15.rustler]# ibstat | tail -n 20
         Port 1:
