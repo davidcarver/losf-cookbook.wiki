@@ -131,9 +131,8 @@ Verify we have IP on the IB interface
        valid_lft forever preferred_lft forever
 ```
 
-Let's use cobbler to get the PXE boot services up and running
-```
-yum -y install cobbler httpd wget bind dhcp
-```
+At this point we should have an Infiniband interface with an IP address. Let's use cobbler to get the PXE boot services up and running. Setting up cobbler is not covered in this document.
+
+
 
 
