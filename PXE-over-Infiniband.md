@@ -72,6 +72,30 @@ Lets get the openib subnet manager running on the server we will be PXE booting 
 [root@scout16.rustler]# chkconfig opensm on
 ```
 
+If everything is working, you will see State: Active where previously it was State: Initializing
+```
+root@scout16.rustler]# ibstat | tail -n 20                                                                                                                                                                         
+        Port 1:
+                State: Active
+                Physical state: LinkUp
+                Rate: 56
+                Base lid: 1
+                LMC: 0
+                SM lid: 1
+                Capability mask: 0x0251486a
+                Port GUID: 0xf4521403007bdea1
+                Link layer: InfiniBand
+        Port 2:
+                State: Down
+                Physical state: Polling
+                Rate: 10
+                Base lid: 0
+                LMC: 0
+                SM lid: 0
+                Capability mask: 0x02514868
+                Port GUID: 0xf4521403007bdea2
+                Link layer: InfiniBand
+```
 
 
 
