@@ -65,6 +65,14 @@ Let's find which ib interface has something plugged into it, look for "LinkUp". 
                 Link layer: InfiniBand
 ```
 
+Lets get the openib subnet manager running on the server we will be PXE booting from. If you already have a subnet manager running somewhere, you don't need to do this.
+```
+[root@scout16.rustler]# yum install opensm
+[root@scout16.rustler]# service opensm start
+[root@scout16.rustler]# chkconfig opensm on
+```
+
+
 
 
 Let's use cobbler for PXE boot
