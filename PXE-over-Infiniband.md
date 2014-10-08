@@ -132,5 +132,11 @@ Verify we have IP on the IB interface
 At this point we should have an Infiniband interface with an IP address. Let's use cobbler to get the PXE boot services up and running. Setting up cobbler is not covered in this document.
 
 
+What is the IP MAC address of the IB card? Good question, there are two ways to find it. You can simply start the flexboot rom and view the MAC address it uses on the console, or you can run mstflint command on the host. This command will let you set custom mac addresses too, which might be handy.
 
+```
+[root@scout15.rustler]# yum install mstflint
+```
+
+Both of these options don't scale very well. This is an issue with PXE over Infiniband at the moment.
 
