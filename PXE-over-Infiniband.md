@@ -138,5 +138,25 @@ What is the IP MAC address of the IB card? Good question, there are two ways to 
 [root@scout15.rustler]# yum install mstflint
 ```
 
-Both of these options don't scale very well. This is an issue with PXE over Infiniband at the moment.
+Both of these options to get the MAC don't scale very well. This is an issue with PXE over Infiniband at the moment.
 
+We also need to verify the firmware on the controller like this.
+```
+[root@scout16.rustler]# lspci | grep Mella
+08:00.0 Network controller: Mellanox Technologies MT27500 Family [ConnectX-3]
+[root@scout16.rustler]# mstflint -d 08:00.0 q
+Image type:      ConnectX
+FW Version:      2.31.5050
+Product Version: 02.31.50.50
+Rom Info:        type=PXE  version=3.4.225 devid=4099 proto=VPI
+Device ID:       4099
+Description:     Node             Port1            Port2            Sys image
+GUIDs:           f4521403007bdea0 f4521403007bdea1 f4521403007bdea2 f4521403007bdea3 
+MACs:                                 f452147bdea1     f452147bdea2
+VSD:             
+PSID:            MT_1090120019
+```
+
+Mellanox versions required for flexboot
+> ConnectX®-3 Firmware fw-ConnectX3 version 2.10.0000 and above
+> ConnectX®-2 Firmware fw-ConnectX2 version 2.8.0600 and above
