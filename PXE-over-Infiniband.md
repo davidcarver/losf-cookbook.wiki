@@ -156,7 +156,17 @@ MACs:                                 f452147bdea1     f452147bdea2
 VSD:             
 PSID:            MT_1090120019
 ```
+wget http://www.mellanox.com/downloads/Drivers/PXE/FlexBoot-3.4.306_EN.tar
+tar xf FlexBoot-3.4.306_EN.tar
+
+The "Device ID" is important, that shows us what FlexBoot rom to install.
+```
+FlexBoot-3.4.306_EN_4099.mrom
+```
+
+
 
 Mellanox versions required for flexboot
 > ConnectX®-3 Firmware fw-ConnectX3 version 2.10.0000 and above
 > ConnectX®-2 Firmware fw-ConnectX2 version 2.8.0600 and above
+
