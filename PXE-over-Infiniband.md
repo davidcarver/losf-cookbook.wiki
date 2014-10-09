@@ -164,6 +164,16 @@ The "Device ID" is important, that shows us what FlexBoot rom to install.
 FlexBoot-3.4.306_EN_4099.mrom
 ```
 
+Burn the rom
+```
+[root@scout15.rustler]# mstflint -d 05:00.0 brom FlexBoot-3.4.306_IB_4099.mrom 
+
+    Current ROM info on flash: N/A
+    New ROM info:              type=PXE  version=3.4.306 devid=4099 proto=IB
+
+Burning ROM image    - OK  
+Restoring signature  - OK  
+```
 
 
 Mellanox versions required for flexboot
