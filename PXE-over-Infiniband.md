@@ -1,13 +1,15 @@
 Netbooting over Infiniband is accomplished through Mellanox's FlexBoot. There may be other ways to pass a PXE rom to an infiniband card, but this is the path of least resistance for the hardware being used to write this document at this time.
 
-
 > For an InfiniBand port, Mellanox FlexBoot implements a network driver with IP over IB 
 > acting as the transport layer. IP over IB is part of the Mellanox OFED for Linux software 
 > package. The binary code is exported by the device as an expansion ROM image.
 > For detailed information on Mellanox FlexBoot see Mellanox FlexBoot User Manual
 
+Mellanox versions required for flexboot in addition to the FlexBoot ROM expanded firmware.
+> ConnectX®-3 Firmware fw-ConnectX3 version 2.10.0000 and above
+> ConnectX®-2 Firmware fw-ConnectX2 version 2.8.0600 and above
 
-Get your infiniband drivers installed. You probably want to reboot after installing these packages.
+First, get your infiniband drivers installed on the host running DHCPD, TFTPD, etc. 
 ```
 yum -y install libmlx4 libmthca ibutils infiniband-diags
 ```
@@ -129,16 +131,15 @@ Verify we have IP on the IB interface
        valid_lft forever preferred_lft forever
 ```
 
-At this point we should have an Infiniband interface with an IP address. Let's use cobbler to get the PXE boot services up and running. Setting up cobbler is not covered in this document.
+At this point we should have an Infiniband interface with an IP address. Let's use cobbler to get the PXE boot services up and running. Setting up cobbler is not covered in this document but do the same configuration you would use for a normal Ethernet interface.
 
-
-What is the IP MAC address of the IB card? Good question, there are two ways to find it. You can simply start the flexboot rom and view the MAC address it uses on the console, or you can run mstflint command on the host. This command will let you set custom mac addresses too, which might be handy.
+What is the IP MAC address of the IB card? Good question, there are two ways to find it. You can simply start the FlexBoot rom and view the MAC address it uses on the console, or you can run mstflint command on the host. This command will let you set custom mac addresses too, which might be handy.
 
 ```
 [root@scout15.rustler]# yum install mstflint
 ```
 
-Both of these options to get the MAC don't scale very well. This is an issue with PXE over Infiniband at the moment.
+
 
 We also need to verify the firmware on the controller like this.
 ```
@@ -183,7 +184,5 @@ Oct  9 12:54:42 scout16.rustler.tacc.utexas.edu dhcpd: DHCPREQUEST for 192.168.9
 Oct  9 12:54:42 scout16.rustler.tacc.utexas.edu dhcpd: DHCPACK on 192.168.99.100 to  via ib0
 ```
 
-Mellanox versions required for flexboot in addition to the FlexBoot ROM expanded firmware.
-> ConnectX®-3 Firmware fw-ConnectX3 version 2.10.0000 and above
-> ConnectX®-2 Firmware fw-ConnectX2 version 2.8.0600 and above
+
 
