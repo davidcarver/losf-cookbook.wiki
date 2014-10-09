@@ -175,8 +175,15 @@ Burning ROM image    - OK
 Restoring signature  - OK  
 ```
 
+Now we have a IPoIB PXE enabled adapter, showing up as "FlexBoot" network bootable card in the BIOS. More good news, the default initrd and vmlinuz of CentIS6.5 includes the Infiniband drivers! Behold, during a fresh installation the InfiniBand device shows up and is able to get an IP address over DHCP:
+```
+Oct  9 12:54:41 scout16.rustler.tacc.utexas.edu dhcpd: DHCPDISCOVER from  via ib0
+Oct  9 12:54:42 scout16.rustler.tacc.utexas.edu dhcpd: DHCPOFFER on 192.168.99.100 to  via ib0
+Oct  9 12:54:42 scout16.rustler.tacc.utexas.edu dhcpd: DHCPREQUEST for 192.168.99.100 (192.168.99.99) from  via ib0
+Oct  9 12:54:42 scout16.rustler.tacc.utexas.edu dhcpd: DHCPACK on 192.168.99.100 to  via ib0
+```
 
-Mellanox versions required for flexboot
+Mellanox versions required for flexboot in addition to the FlexBoot ROM expanded firmware.
 > ConnectX®-3 Firmware fw-ConnectX3 version 2.10.0000 and above
 > ConnectX®-2 Firmware fw-ConnectX2 version 2.8.0600 and above
 
