@@ -190,4 +190,6 @@ Oct  9 12:54:42 scout16.rustler.tacc.utexas.edu dhcpd: DHCPACK on 192.168.99.100
 
 [root@node01.cluster]# for RPM in $(ls /tmp/ibrpms); do losf --yes addrpm /tmp/ibrpms/$RPM --alias=ib; done
 
+losf --yes addalias ib
+update
 ```
