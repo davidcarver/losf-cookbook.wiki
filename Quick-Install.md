@@ -1,18 +1,33 @@
-Disable selinux, we'll address how to work within selinux in another document.
+Disable selinux, how to work with selinux will be in another document.
 
 ```
-echo 0 > /selinux/enforce
-sed -i 's/SELINUX=enforcing/SELINUX=disabled/g' /etc/sysconfig/selinux
-sed -i 's/SELINUX=enforcing/SELINUX=disabled/g' /etc/selinux/config
+[root@master2 ~]# setenforce 0
+[root@master2 ~]# sed -i 's/SELINUX=enforcing/SELINUX=permissive/g' /etc/sysconfig/selinux
+[root@master2 ~]# sed -i 's/SELINUX=enforcing/SELINUX=permissive/g' /etc/selinux/config
 ```
 
-We will need the EPEL repository
+Add the EPEL repository
 ```
 rpm -i http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
+```
+
+Upgrade all packages
+```
+yum -y upgrade
 ```
 
 Install some things we will need for cobbler
 ```
 yum -y install cobbler httpd wget bind dhcp
+```
+
+Configure cobbler server address in /etc/cobbler/settings
+```
+server: 129.114.57.2
+```
+
+Configure cobbler to enable dns management in /etc/cobbler/settings
+```
+manage_dns: 1
 ```
 
