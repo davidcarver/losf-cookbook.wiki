@@ -79,7 +79,11 @@ options {
 };
 ```
 
-
+For tftp, start xinetd
+```
+[root@master ~]# service xinetd start
+[root@master ~]# chkconfig xinetd on
+```
 
 Start cobbler for the first time
 ```
@@ -87,6 +91,12 @@ Start cobbler for the first time
 Starting httpd: 
 [root@master ~]# service cobblerd start
 Starting cobbler daemon:                                   [  OK  ]
+```
+
+Always start cobbler and httpd
+```
+[root@master ~]# chkconfig cobblerd on
+[root@master ~]# chkconfig httpd on
 ```
 
 Get the network bootloaders for cobbler
