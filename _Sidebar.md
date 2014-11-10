@@ -1,8 +1,8 @@
   * [Home](https://github.com/hilmiller/learn-losf/wiki)
   * [Why choose LosF](https://github.com/hilmiller/losf-cookbook/wiki/Why-choose-LosF)
   * [System Architecture](https://github.com/hilmiller/learn-losf/wiki/System-Architecture)
-  * [LosF Installation](https://github.com/hilmiller/learn-losf/wiki)
-    * [Install Guide](https://github.com/hilmiller/losf-cookbook/wiki/Install-guide)
+  * LosF Installation
+    * [First Install Guide](https://github.com/hilmiller/losf-cookbook/wiki/Install-guide)
     * [PXE over Infiniband](https://github.com/hilmiller/losf-cookbook/wiki/PXE-over-Infiniband)
     * [IPMI Configuration](https://github.com/hilmiller/learn-losf/wiki)
     * [System Topology](https://github.com/hilmiller/learn-losf/wiki)
