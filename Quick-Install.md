@@ -30,6 +30,13 @@ Configure cobbler to enable dns management in /etc/cobbler/settings
 ```
 manage_dns: 1
 ```
+Configure cobbler kickstart password in /etc/cobbler/settings
+```
+# The simplest way to change the password is to run 
+# openssl passwd -1
+# and put the output between the "" below.
+default_password_crypted: "$1$mF86/UHC$WvcIcX2t6crBz2onWxyac."
+```
 
 Configure cobbler to manage forward and reverse dns zones in /etc/cobbler/settings
 ```
@@ -70,5 +77,15 @@ options {
           allow-transfer  { 129.100.100.50; };
           recursion yes;
 };
+```
+
+
+
+Start cobbler for the first time
+```
+[root@master ~]# service httpd start
+Starting httpd: 
+[root@master ~]# service cobblerd start
+Starting cobbler daemon:                                   [  OK  ]
 ```
 
