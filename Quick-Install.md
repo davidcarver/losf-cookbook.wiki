@@ -140,6 +140,10 @@ Install some dependencies of LosF
 [root@master ~]# yum install git yum perl-Log-Log4perl yum-plugin-downloadonly perl-Config-IniFiles
 ```
 
-Install LosF, /admin is a reasonable location but not reuired
+Install LosF, /admin is the normal location for this.
+```
 [root@master ~]# cd /admin
-git pull https://github.com/hpcsi/losf.git
+[root@master admin]# wget https://github.com/hpcsi/losf/archive/master.zip
+[root@master admin]# unzip master.zip
+[root@master2 admin]# mv losf-master/ losf
+```
