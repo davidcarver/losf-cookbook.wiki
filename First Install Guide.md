@@ -172,6 +172,17 @@ if [ -d /admin/losf ];then
 fi
 ```
 
+Add an NFS export for the /admin directory to share the losf configuration for the nodes in /etc/exports
+```
+/admin 192.168.100.0/255.255.255.0(rw,async,no_root_squash)
+```
+
+Start the NFS service
+```
+[root@master ~]# service nfs start
+[root@master ~]# chkconfig nfs on
+```
+
 At this point, you should be able to run the update utility on the master node like this
 ```
 [root@master ~]# update
