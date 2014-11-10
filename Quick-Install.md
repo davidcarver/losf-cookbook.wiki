@@ -150,3 +150,14 @@ Install LosF, /admin is the normal location for this.
 [root@master admin]# mv losf-master/ losf
 ```
 
+Create this configuration file for losf, containing one simple location identifying the configuration directory.
+``` 
+[root@master admin]# echo "/admin/losf/config/" > /admin/losf/config/config_dir
+```
+
+Run this configuration utility, passing it a single argument representing your desired cluster name.
+```
+[root@master admin]# /admin/losf/initconfig clusternamehere
+```
+
+
