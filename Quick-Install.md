@@ -115,14 +115,11 @@ There are a few ways to do this, rsync is probably the best in most situations
 [root@master ~]# cobbler import --path=rsync://ftp.utexas.edu/CentOS/6/os/x86_64/ --name=centos6 --arch=x86_64
 ```
 
-Make a mirror for the main operating system. Wait, did we already do that by importing that rsync path earlier? Sort of, the distro is used to pxe boot the host. It is not meant to be used for upgrades and installing software. This repository we are making here will be upgraded and used to install software in the future.
+Make a mirror for the main operating system, EPEL, and Updates. 
 ```
-[root@master ~]# cobbler repo add --mirror=http://ftp.utexas.edu/centos/6/os/x86_64 --name=centos6
-```
-
-Make a mirror for EPEL
-```
-cobbler repo add --mirror=http://mirror.utexas.edu/epel/6/x86_64 --name=epel6
+[root@master ~]# cobbler repo add --mirror=http://mirror.utexas.edu/centos/6/extras/x86_64/ --name=centos6
+[root@master ~]# cobbler repo add --mirror=http://mirror.utexas.edu/epel/6/x86_64 --name=epel6
+[root@master ~]# cobbler repo add --mirror=http://mirror.utexas.edu/centos/6/updates/x86_64 --name=updates6
 ```
 
 It is a good habit to run cobbler sync after making changes to cobbler.
@@ -145,5 +142,6 @@ Install LosF, /admin is the normal location for this.
 [root@master ~]# cd /admin
 [root@master admin]# wget https://github.com/hpcsi/losf/archive/master.zip
 [root@master admin]# unzip master.zip
-[root@master2 admin]# mv losf-master/ losf
+[root@master admin]# mv losf-master/ losf
 ```
+
