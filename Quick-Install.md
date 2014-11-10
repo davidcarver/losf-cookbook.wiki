@@ -89,3 +89,19 @@ Starting httpd:
 Starting cobbler daemon:                                   [  OK  ]
 ```
 
+Get the network bootloaders for cobbler
+```
+[root@master ~]# cobbler get-loaders
+```
+
+You can now cobbler sync for the first time
+```
+[root@master2 ~]# cobbler sync
+```
+
+Create a distribution in Cobbler, in this example we are using 6 (rolling)
+There are a few ways to do this, rsync is probably the best in most situations
+```
+[root@master ~]# cobbler import --path=rsync://ftp.utexas.edu/CentOS/6/os/x86_64/ --name=centos6 --arch=x86_64
+```
+
