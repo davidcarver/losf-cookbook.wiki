@@ -47,3 +47,13 @@ Configure cobbler to manage dhcp
 manage_dhcp: 1
 ```
 
+Configure the dhcp server through cobbler in /etc/cobbler/dhcp.template
+You should only really need to modify this block
+```
+subnet 192.168.100.0 netmask 255.255.255.0 {
+     option routers             192.168.100.1;
+     option domain-name-servers 192.168.100.2;
+     option subnet-mask         255.255.255.0;
+     range dynamic-bootp        192.168.100.10 192.168.100.125;
+```
+
