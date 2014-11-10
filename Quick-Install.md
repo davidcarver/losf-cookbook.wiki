@@ -106,7 +106,7 @@ Get the network bootloaders for cobbler
 
 You can now cobbler sync for the first time
 ```
-[root@master2 ~]# cobbler sync
+[root@master ~]# cobbler sync
 ```
 
 Create a distribution in Cobbler, in this example we are using 6 (rolling)
@@ -115,28 +115,33 @@ There are a few ways to do this, rsync is probably the best in most situations
 [root@master ~]# cobbler import --path=rsync://ftp.utexas.edu/CentOS/6/os/x86_64/ --name=centos6 --arch=x86_64
 ```
 
-Make a mirror for the main operating system, EPEL, and Updates. 
+Make a mirror for the main operating system, EPEL, updates, and extras.
 ```
 [root@master ~]# cobbler repo add --mirror=http://mirror.utexas.edu/centos/6/extras/x86_64/ --name=centos6
 [root@master ~]# cobbler repo add --mirror=http://mirror.utexas.edu/epel/6/x86_64 --name=epel6
 [root@master ~]# cobbler repo add --mirror=http://mirror.utexas.edu/centos/6/updates/x86_64 --name=updates6
+[root@master ~]# cobbler repo add --mirror=http://mirror.utexas.edu/centos/6/extras/x86_64/ --name=extras6
 ```
 
 It is a good habit to run cobbler sync after making changes to cobbler.
 ```
-cobbler sync
+[root@master ~]# cobbler sync
 ```
 
 Mirror the repositories we have added to the local machine. 
 ```
-cobbler reposync
+[root@master ~]# cobbler reposync
+```
+
+Add the mirrors to our system profile in cobbler
+```
+[root@master ~]# cobbler profile edit --name=centos6-x86_64 --repos="centos6 epel6 updates6 extras6"
 ```
 
 Install some dependencies of LosF
 ```
 [root@master ~]# yum install git yum perl-Log-Log4perl yum-plugin-downloadonly perl-Config-IniFiles
 ```
-
 Install LosF, /admin is the normal location for this.
 ```
 [root@master ~]# cd /admin
