@@ -160,4 +160,14 @@ Run this configuration utility, passing it a single argument representing your d
 [root@master admin]# /admin/losf/initconfig clusternamehere
 ```
 
+You probably want to have these losf related locations in your path as root, so add this to your /root/.bashrc
+```
+# Losf paths
+if [ -d /admin/losf/utils ];then
+    export PATH=/admin/losf/utils:$PATH
+fi
 
+if [ -d /admin/losf ];then
+    export PATH=/admin/losf:$PATH
+fi
+```
