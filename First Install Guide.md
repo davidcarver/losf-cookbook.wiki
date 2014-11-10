@@ -201,4 +201,4 @@ At this point, you should be able to run the update utility on the master node l
 OK: [RPMs: OS     0/0  Custom     0/0] [Files:    0/0] [Links:   0/0] [Services:   0/0] [Perms:   0/0] -> master
 ```
 
-The installation is now done, you probably want to add a new "node type" next. 
+The installation is now done, you probably want to add a new "node type" next. You will find how to do that in another section of this documentation.
