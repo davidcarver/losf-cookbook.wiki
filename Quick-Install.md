@@ -57,3 +57,18 @@ subnet 192.168.100.0 netmask 255.255.255.0 {
      range dynamic-bootp        192.168.100.10 192.168.100.125;
 ```
 
+Configure the name server through cobbler in /etc/cobbler/named.template
+You should only really need to modify this block
+```
+options {
+          listen-on port 53 { 192.168.100.2; };
+          directory       "/var/named";
+          dump-file       "/var/named/data/cache_dump.db";
+          statistics-file "/var/named/data/named_stats.txt";
+          memstatistics-file "/var/named/data/named_mem_stats.txt";
+          allow-query     { 192.168.100.0/24; };
+          allow-transfer  { 129.100.100.50; };
+          recursion yes;
+};
+```
+
