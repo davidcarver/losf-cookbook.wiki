@@ -23,11 +23,27 @@ yum -y install cobbler httpd wget bind dhcp
 
 Configure cobbler server address in /etc/cobbler/settings
 ```
-server: 129.114.57.2
+server: 192.168.100.2
 ```
 
 Configure cobbler to enable dns management in /etc/cobbler/settings
 ```
 manage_dns: 1
+```
+
+Configure cobbler to manage forward and reverse dns zones in /etc/cobbler/settings
+```
+manage_forward_zones: ['clustername.tacc.utexas.edu']
+manage_reverse_zones: ['192.168.100']
+```
+
+Configure cobbler to send PXE booting clients to the master node
+```
+next_server: 192.168.100.2
+```
+
+Configure cobbler to manage dhcp
+```
+manage_dhcp: 1
 ```
 
