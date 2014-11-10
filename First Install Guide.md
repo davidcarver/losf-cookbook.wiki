@@ -171,3 +171,23 @@ if [ -d /admin/losf ];then
     export PATH=/admin/losf:$PATH
 fi
 ```
+
+At this point, you should be able to run the update utility on the master node like this
+```
+[root@master2 ~]# update
+** Config dir -> /admin/losf/config
+** Checking on OS packages to remove (discovery:master)
+** Checking on Custom packages to remove (discovery:master)
+** Syncing OS packages (discovery:master)
+** Syncing Custom packages (discovery:master)
+** Syncing configuration files (discovery:master)
+** Syncing partial file contents (discovery:master)
+** Syncing non-existence of configuration files (discovery:master)
+** Syncing soft links (discovery:master)
+** Syncing runlevel services (discovery:master)
+** Syncing file/directory permissions (discovery:master)
+
+OK: [RPMs: OS     0/0  Custom     0/0] [Files:    0/0] [Links:   0/0] [Services:   0/0] [Perms:   0/0] -> master
+```
+
+The installation is now done, you probably want to add a new "node type" next. 
