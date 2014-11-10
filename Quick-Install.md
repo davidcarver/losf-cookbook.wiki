@@ -134,3 +134,12 @@ Mirror the repositories we have added to the local machine.
 ```
 cobbler reposync
 ```
+
+Install some dependencies of LosF
+```
+[root@master ~]# yum install git yum perl-Log-Log4perl yum-plugin-downloadonly perl-Config-IniFiles
+```
+
+Install LosF, /admin is a reasonable location but not reuired
+[root@master ~]# cd /admin
+git pull https://github.com/hpcsi/losf.git
