@@ -18,6 +18,7 @@
     * [ipxe](https://github.com/hilmiller/learn-losf/wiki)
     * [asdfasdf](https://github.com/hilmiller/learn-losf/wiki)
   * [Node configuration](https://github.com/hilmiller/learn-losf/wiki)
+    * [Recover a LosF file](https://github.com/hilmiller/learn-losf/wiki)
     * [Modify a file](https://github.com/hilmiller/learn-losf/wiki)
     * [Append a file](https://github.com/hilmiller/learn-losf/wiki)
     * [Delete a file](https://github.com/hilmiller/learn-losf/wiki)
