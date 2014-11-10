@@ -174,7 +174,7 @@ fi
 
 At this point, you should be able to run the update utility on the master node like this
 ```
-[root@master2 ~]# update
+[root@master ~]# update
 ** Config dir -> /admin/losf/config
 ** Checking on OS packages to remove (discovery:master)
 ** Checking on Custom packages to remove (discovery:master)
