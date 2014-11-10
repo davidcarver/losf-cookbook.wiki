@@ -1,9 +1,9 @@
 Disable selinux, how to work with selinux will be in another document.
 
 ```
-[root@master2 ~]# setenforce 0
-[root@master2 ~]# sed -i 's/SELINUX=enforcing/SELINUX=permissive/g' /etc/sysconfig/selinux
-[root@master2 ~]# sed -i 's/SELINUX=enforcing/SELINUX=permissive/g' /etc/selinux/config
+[root@master ~]# setenforce 0
+[root@master ~]# sed -i 's/SELINUX=enforcing/SELINUX=permissive/g' /etc/sysconfig/selinux
+[root@master ~]# sed -i 's/SELINUX=enforcing/SELINUX=permissive/g' /etc/selinux/config
 ```
 
 Add the EPEL repository
