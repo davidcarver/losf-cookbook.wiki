@@ -11,8 +11,8 @@
     * [Version Control](https://github.com/hilmiller/learn-losf/wiki)
   * Node management
     * [Parallel ssh](https://github.com/hilmiller/learn-losf/wiki)
-    * [Create New Node Type](https://github.com/hilmiller/losf-cookbook/wiki/Create-node-type)
-    * [Create New Node](https://github.com/hilmiller/losf-cookbook/wiki/Create-new-node)
+    * [Create Node Type](https://github.com/hilmiller/losf-cookbook/wiki/Create-node-type)
+    * [Create Node](https://github.com/hilmiller/losf-cookbook/wiki/Create-node)
     * [Remove a node](https://github.com/hilmiller/learn-losf/wiki)
     * [Add a new file](https://github.com/hilmiller/learn-losf/wiki)
     * [isol](https://github.com/hilmiller/learn-losf/wiki)
