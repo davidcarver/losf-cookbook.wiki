@@ -46,3 +46,8 @@ domainname = discovery.tacc.utexas.edu
 master = master2
 login = login[1-3]
 ```
+
+To finish adding the node type, run losf sync which will apply these changes.
+```
+[root@master config]# losf sync
+```
