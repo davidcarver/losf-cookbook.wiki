@@ -9,8 +9,9 @@
     * [Kickstart Customization](https://github.com/hilmiller/learn-losf/wiki)
     * [Cobbler Integration](https://github.com/hilmiller/learn-losf/wiki)
     * [Version Control](https://github.com/hilmiller/learn-losf/wiki)
-  * [Node management](https://github.com/hilmiller/learn-losf/wiki)
+  * Node management
     * [Parallel ssh](https://github.com/hilmiller/learn-losf/wiki)
+    * [Create node type](https://github.com/hilmiller/losf-cookbook/wiki/Create-node-type)
     * [Add a node](https://github.com/hilmiller/learn-losf/wiki)
     * [Remove a node](https://github.com/hilmiller/learn-losf/wiki)
     * [Add a new file](https://github.com/hilmiller/learn-losf/wiki)
