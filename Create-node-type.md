@@ -15,15 +15,34 @@ So in config.clustername
 login   = centos6-x86_64
 ```
 
-Configure losf to tell cobbler that this host should be managed in DNS
+Configure losf to tell cobbler that this host should be managed in DNS in /admin/losf/config/config.clustername
 ```
 [DNS-Enable]
 login   = yes
 ```
 
-Confgure losf to tell cobbler that this host should use a specific DNS server, which is usually the address of the master node.
+Confgure losf to tell cobbler that this host should use a specific DNS server, which is usually the address of the master node in /admin/losf/config/config.clustername
 ```
 [Name-Servers]
 login   = 192.168.100.2
 ```
 
+Configure losf to tell cobbler that this host should use a default search domain in /admin/losf/config/config.clustername
+```
+[Name-Servers-Search]
+login   = clustername.tacc.utexas.edu
+```
+
+Configure losf to assign a regular expression of hostnames that will be treated as the node type. For example, this will assign the hostnames login1, login2, and login3 to the node type login in /admin/losf/config/config.machines
+```
+[clustername]
+
+# Define unique domainname for this cluster
+
+domainname = discovery.tacc.utexas.edu
+
+# Define unique node types via hostname regular expressions
+
+master = master2
+login = login[1-3]
+```
