@@ -12,3 +12,18 @@ Configure the profile to be used for the node type in /admin/losf/config/config.
 So in config.clustername
 ```
 [Profiles]
+login   = centos6-x86_64
+```
+
+Configure losf to tell cobbler that this host should be managed in DNS
+```
+[DNS-Enable]
+login   = yes
+```
+
+Confgure losf to tell cobbler that this host should use a specific DNS server, which is usually the address of the master node.
+```
+[Name-Servers]
+login   = 192.168.100.2
+```
+
