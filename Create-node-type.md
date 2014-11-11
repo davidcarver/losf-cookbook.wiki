@@ -1,3 +1,5 @@
+The example node type is "login". Node types are a category of nodes that can be applied to nodes later.
+
 Configure the kickstart file to be used for the node type in /admin/losf/config/config.clustername 
 ```
 [Kickstarts]
