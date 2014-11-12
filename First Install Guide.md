@@ -6,6 +6,17 @@ Disable selinux, how to work with selinux will be in another document.
 [root@master ~]# sed -i 's/SELINUX=enforcing/SELINUX=permissive/g' /etc/selinux/config
 ```
 
+Allow cluster networks access to this master host in /etc/sysconfig/iptables
+```
+-A INPUT -s 192.168.100.0/24 -j ACCEPT
+```
+
+Restart iptables to apply the new configuration
+```
+root@master config]# service iptables restart
+```
+
+
 Add the EPEL repository
 ```
 rpm -i http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
