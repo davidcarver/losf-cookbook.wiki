@@ -44,3 +44,5 @@ Use losf to reload and apply changes to cobbler
 --> sync successful
 --> number of hosts currently registered = 1
 ```
+
+At this point, you should be able to netboot the node.
