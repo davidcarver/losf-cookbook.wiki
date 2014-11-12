@@ -4,6 +4,7 @@
   * LosF Installation
     * [Install Guide](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
     * [PXE over Infiniband](https://github.com/hilmiller/losf-cookbook/wiki/PXE-over-Infiniband)
+    * [Kickstart Snippet](https://github.com/hilmiller/losf-cookbook/wiki/LosF-Kickstart-Snippet)
     * [IPMI Configuration](https://github.com/hilmiller/learn-losf/wiki)
     * [System Topology](https://github.com/hilmiller/learn-losf/wiki)
     * [Kickstart Customization](https://github.com/hilmiller/learn-losf/wiki)
