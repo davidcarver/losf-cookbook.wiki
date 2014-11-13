@@ -17,6 +17,7 @@
     * [Create Node Type](https://github.com/hilmiller/losf-cookbook/wiki/Create-node-type)
     * [Create Node](https://github.com/hilmiller/losf-cookbook/wiki/Create-node)
     * [Remove a node](https://github.com/hilmiller/learn-losf/wiki)
+    * [Replace Node](https://github.com/hilmiller/learn-losf/wiki)
     * [Add a new file](https://github.com/hilmiller/learn-losf/wiki)
     * [isol](https://github.com/hilmiller/learn-losf/wiki)
     * [ipxe](https://github.com/hilmiller/learn-losf/wiki)
