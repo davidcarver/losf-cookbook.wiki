@@ -25,7 +25,7 @@
   * Node configuration
     * [Recover a LosF file](https://github.com/hilmiller/learn-losf/wiki)
     * [Create File](https://github.com/hilmiller/losf-cookbook/wiki/Create-File)
-    * [Same File Multi-Node Type](https://github.com/hilmiller/losf-cookbook/wiki/Test)
+    * [Same File Two Node Types](https://github.com/hilmiller/losf-cookbook/wiki/Test)
     * [Append a file](https://github.com/hilmiller/learn-losf/wiki)
     * [Delete a file](https://github.com/hilmiller/learn-losf/wiki)
     * [Start or stop a service](https://github.com/hilmiller/learn-losf/wiki)
