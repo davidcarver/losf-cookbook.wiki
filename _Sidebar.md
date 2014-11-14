@@ -22,10 +22,10 @@
     * [isol](https://github.com/hilmiller/learn-losf/wiki)
     * [ipxe](https://github.com/hilmiller/learn-losf/wiki)
     * [asdfasdf](https://github.com/hilmiller/learn-losf/wiki)
-  * [Node configuration](https://github.com/hilmiller/learn-losf/wiki)
+  * Node configuration
     * [Recover a LosF file](https://github.com/hilmiller/learn-losf/wiki)
-    * [Add File](https://github.com/hilmiller/losf-cookbook/wiki/Create-File)
-    * [Add File to more types](https://github.com/hilmiller/losf-cookbook/wiki/Create-File)
+    * [Create File](https://github.com/hilmiller/losf-cookbook/wiki/Create-File)
+    * [Share File on Two Node Types](https://github.com/hilmiller/losf-cookbook/wiki/Test)
     * [Append a file](https://github.com/hilmiller/learn-losf/wiki)
     * [Delete a file](https://github.com/hilmiller/learn-losf/wiki)
     * [Start or stop a service](https://github.com/hilmiller/learn-losf/wiki)
