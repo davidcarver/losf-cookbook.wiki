@@ -43,7 +43,7 @@ Creating /tmp/losf directory to store orig file during syncing
 UPDATED: [RPMs: OS     0/0  Custom     0/0] [Files:    2/1] [Links:   0/0] [Services:   0/0] [Perms:   0/0] -> login
 ```
 
-This will result in this file
+Now this original file
 ```
 
 #
@@ -62,7 +62,7 @@ sysfs                   /sys                    sysfs   defaults        0 0
 proc                    /proc                   proc    defaults        0 0
 ```
 
-To this file
+Will change to this file
 ```
 
 #
