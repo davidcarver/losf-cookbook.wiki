@@ -26,7 +26,7 @@
     * [Recover a LosF file](https://github.com/hilmiller/learn-losf/wiki)
     * [Create File](https://github.com/hilmiller/losf-cookbook/wiki/Create-File)
     * [Share File With Nodetypes](https://github.com/hilmiller/losf-cookbook/wiki/Share-File-With-Nodetypes)
-    * [Append a file](https://github.com/hilmiller/learn-losf/wiki)
+    * [Partially modify File](https://github.com/hilmiller/losf-cookbook/wiki/Create-File)
     * [Delete a file](https://github.com/hilmiller/learn-losf/wiki)
     * [Start or stop a service](https://github.com/hilmiller/learn-losf/wiki)
     * [Install rpm from repository](https://github.com/hilmiller/learn-losf/wiki)
