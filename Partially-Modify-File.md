@@ -86,6 +86,6 @@ proc                    /proc                   proc    defaults        0 0
 # process. Knock yourself out adding customizations to the rest of the file as 
 # anything outside of the delimited section will be preserved.
 #
-master2.discovery.tacc.utexas.edu:/admin /admin nfs     defaults        0 0
+master.clustername.tacc.utexas.edu:/admin /admin nfs     defaults        0 0
 #----------------------------------------------------------------end-sync-losf-
 ```
