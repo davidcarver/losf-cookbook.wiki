@@ -12,6 +12,7 @@
     * [Version Control](https://github.com/hilmiller/learn-losf/wiki)
     * [IPMI Considerations](https://github.com/hilmiller/learn-losf/wiki)
     * [PXE over Infiniband](https://github.com/hilmiller/losf-cookbook/wiki/PXE-over-Infiniband)
+    * [DNS Zone Authority](https://github.com/hilmiller/losf-cookbook/wiki/DNS-Zone-Authority)
   * Node management
     * [Parallel ssh](https://github.com/hilmiller/learn-losf/wiki)
     * [Create Node Type](https://github.com/hilmiller/losf-cookbook/wiki/Create-node-type)
