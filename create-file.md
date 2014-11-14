@@ -8,7 +8,7 @@ To add a file for the node type "master", create the file here.
 # vim /admin/losf/config/const_files/clustername/master/hosts
 ```
 
-The location of the file in the node type directory is unrelated to where it will be put into the node. That information is set here /admin/losf/config/config.discovery
+The location of the file in the node type directory is unrelated to where it will be put into the node. That information is set here /admin/losf/config/config.clustername
 
 ```
 [ConfigFiles]
