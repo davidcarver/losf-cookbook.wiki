@@ -11,6 +11,7 @@ Configure the profile to be used for the node type in /admin/losf/config/config.
 [root@master kickstarts]# cobbler profile list
    centos6-x86_64
 ```
+
 So in config.clustername
 ```
 [Profiles]
