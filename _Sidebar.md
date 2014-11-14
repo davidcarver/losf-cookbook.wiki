@@ -33,3 +33,5 @@
     * [Start or stop a service](https://github.com/hilmiller/learn-losf/wiki)
     * [Install rpm from repository](https://github.com/hilmiller/learn-losf/wiki)
     * [Install rpm from local disk](https://github.com/hilmiller/learn-losf/wiki)
+    * [Remove Package](https://github.com/hilmiller/learn-losf/wiki)
+    * [Install Yum Groupinstall](https://github.com/hilmiller/learn-losf/wiki)
