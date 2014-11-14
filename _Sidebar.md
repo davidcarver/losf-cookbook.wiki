@@ -24,7 +24,7 @@
     * [asdfasdf](https://github.com/hilmiller/learn-losf/wiki)
   * [Node configuration](https://github.com/hilmiller/learn-losf/wiki)
     * [Recover a LosF file](https://github.com/hilmiller/learn-losf/wiki)
-    * [Create a file](https://github.com/hilmiller/wiki/create-a-file)
+    * [Create file](https://github.com/hilmiller/wiki/create-file)
     * [Append a file](https://github.com/hilmiller/learn-losf/wiki)
     * [Delete a file](https://github.com/hilmiller/learn-losf/wiki)
     * [Start or stop a service](https://github.com/hilmiller/learn-losf/wiki)
