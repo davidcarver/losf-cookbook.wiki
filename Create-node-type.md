@@ -49,6 +49,11 @@ master = master2
 login = login[1-3]
 ```
 
+Create a directory for the configuration files associated with this new node type
+```
+[root@master]# mkdir /admin/losf/config/const_files/clustername/login
+```
+
 To finish adding the node type, run losf sync which will apply these changes.
 ```
 [root@master config]# losf sync
