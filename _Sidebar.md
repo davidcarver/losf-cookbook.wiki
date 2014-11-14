@@ -1,7 +1,7 @@
   * [Home](https://github.com/hilmiller/learn-losf/wiki)
   * [Why choose LosF](https://github.com/hilmiller/losf-cookbook/wiki/Why-choose-LosF)
   * [System Architecture](https://github.com/hilmiller/learn-losf/wiki/System-Architecture)
-  * LosF Installation
+  * Installation
     * [Installation Summary](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
     * [Storage Preparation](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
     * [SELinux Configuration](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
@@ -13,6 +13,7 @@
     * [IPMI Considerations](https://github.com/hilmiller/learn-losf/wiki)
     * [PXE over Infiniband](https://github.com/hilmiller/losf-cookbook/wiki/PXE-over-Infiniband)
     * [DNS Zone Authority](https://github.com/hilmiller/losf-cookbook/wiki/DNS-Zone-Authority)
+    * [SLURM Installation](https://github.com/hilmiller/losf-cookbook/wiki/SLURM-Installation)
   * Node management
     * [Parallel ssh](https://github.com/hilmiller/learn-losf/wiki)
     * [Create Node Type](https://github.com/hilmiller/losf-cookbook/wiki/Create-node-type)
