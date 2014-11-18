@@ -11,4 +11,4 @@ tmpfs                            32G     0   32G   0%  /dev/shm
 /dev/mapper/vg_storage-lv_admin 481G  223G  456G   49% /admin
 ```
 
-The /var directory should have sufficient space for Cobbler repositories. The /admin directory should have sufficient space for all RPMs that will be installed on all nodes. This may be more than you would expect, because when installing an RPM in LosF, the normal yum repository is not where the rpm is downloaded from. Every rpm added in LosF is instead copied to the local /admin/losf/ installation directory and there should be space to accomodate them.
+The /var directory should have sufficient space for Cobbler repositories. The /admin directory should have sufficient space for all RPMs that will be installed on all nodes. This may be more than you would expect, because when installing an RPM in LosF, the normal yum repository is not where the rpm is downloaded from. Every rpm added in LosF is instead copied to the local /admin/losf/ installation directory and there should be space to accomodate all of them.
