@@ -26,6 +26,9 @@
     * [asdfasdf](https://github.com/hilmiller/learn-losf/wiki)
   * Node configuration
     * [Recover a LosF file](https://github.com/hilmiller/learn-losf/wiki)
+    * [Set file permissions](https://github.com/hilmiller/learn-losf/wiki)
+    * [Set directory permissions](https://github.com/hilmiller/learn-losf/wiki)
+    * [Create a directory](https://github.com/hilmiller/learn-losf/wiki)
     * [Create File](https://github.com/hilmiller/losf-cookbook/wiki/Create-File)
     * [Share File With Nodetypes](https://github.com/hilmiller/losf-cookbook/wiki/Share-File-With-Nodetypes)
     * [Partially Modify File](https://github.com/hilmiller/losf-cookbook/wiki/Partially-Modify-File)
