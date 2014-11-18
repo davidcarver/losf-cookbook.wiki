@@ -8,7 +8,7 @@
     * [Iptables Configuration](https://github.com/hilmiller/losf-cookbook/wiki/Iptables-Configuration)
     * [Cobbler Installation](https://github.com/hilmiller/losf-cookbook/wiki/Cobbler-Installation)
     * [LosF Installation](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
-    * [Kickstart Customization](https://github.com/hilmiller/losf-cookbook/wiki/LosF-Kickstart-Snippet)
+    * [Kickstart Customization](https://github.com/hilmiller/losf-cookbook/wiki/Kickstart-Customization)
     * [Version Control](https://github.com/hilmiller/learn-losf/wiki)
     * [IPMI Considerations](https://github.com/hilmiller/learn-losf/wiki)
     * [PXE over Infiniband](https://github.com/hilmiller/losf-cookbook/wiki/PXE-over-Infiniband)
