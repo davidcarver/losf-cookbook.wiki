@@ -7,7 +7,7 @@
     * [SELinux Configuration](https://github.com/hilmiller/losf-cookbook/wiki/SELinux-Configuration)
     * [Iptables Configuration](https://github.com/hilmiller/losf-cookbook/wiki/Iptables-Configuration)
     * [Cobbler Installation](https://github.com/hilmiller/losf-cookbook/wiki/Cobbler-Installation)
-    * [LosF Installation](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
+    * [LosF Installation](https://github.com/hilmiller/losf-cookbook/wiki/LosF-Installation)
     * [Kickstart Customization](https://github.com/hilmiller/losf-cookbook/wiki/Kickstart-Customization)
     * [Version Control](https://github.com/hilmiller/learn-losf/wiki)
     * [IPMI Considerations](https://github.com/hilmiller/learn-losf/wiki)
