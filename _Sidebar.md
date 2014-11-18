@@ -4,7 +4,7 @@
   * Installation
     * [Installation Summary](https://github.com/hilmiller/losf-cookbook/wiki/Installation-Summary)
     * [Storage Preparation](https://github.com/hilmiller/losf-cookbook/wiki/Storage-Preparation)
-    * [SELinux Configuration](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
+    * [SELinux Configuration](https://github.com/hilmiller/losf-cookbook/wiki/SELinux-Configuration)
     * [Iptables Configuration](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
     * [Cobbler Installation](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
     * [LosF Installation](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
