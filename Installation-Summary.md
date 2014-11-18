@@ -14,7 +14,7 @@ This is a quick, high-level summary of the LosF installation process.
 
 * Version Control -  A relevant discussion on using version control and LosF. 
 
-*IPMI Considerations - LosF can manage nodes using handy IPMI scripts. There are automated ways to configure IPMI that are included here.
+* IPMI Considerations - LosF can manage nodes using handy IPMI scripts. There are automated ways to configure IPMI that are included here.
 
 * PXE over Infiniband - Some meta-discussion on using PXE without an Ethernet connection to nodes.
 
