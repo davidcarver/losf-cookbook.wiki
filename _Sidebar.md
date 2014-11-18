@@ -2,7 +2,7 @@
   * [Why choose LosF](https://github.com/hilmiller/losf-cookbook/wiki/Why-choose-LosF)
   * [System Architecture](https://github.com/hilmiller/learn-losf/wiki/System-Architecture)
   * Installation
-    * [Installation Summary](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
+    * [Installation Summary](https://github.com/hilmiller/losf-cookbook/wiki/Installation-Summary)
     * [Storage Preparation](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
     * [SELinux Configuration](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
     * [Iptables Configuration](https://github.com/hilmiller/losf-cookbook/wiki/Install-Guide)
