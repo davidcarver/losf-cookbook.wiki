@@ -16,11 +16,11 @@ yum -y install libmlx4 libmthca ibutils infiniband-diags
 
 Make the driver for IP over IB load every time by making this file.
 ```
-[root@scout16.rustler]# pwd
+[root@node16.cluster]# pwd
 /etc/sysconfig/modules
-[root@scout16.rustler]# vim ib.modules
-[root@scout16.rustler]# chmod +x ib.modules 
-[root@scout16.rustler]# cat ib.modules 
+[root@node16.cluster]# vim ib.modules
+[root@node16.cluster]# chmod +x ib.modules 
+[root@node16.cluster]# cat ib.modules 
 #!/bin/bash
 
 # Common modules
@@ -33,7 +33,7 @@ modprobe ib_ipoib 2>&1
 
 At this point, after a reboot or manually adding the kernel module, your IB interfaces should show up.
 ```
-[root@scout16.rustler]# ip link show | grep ib 
+[root@node16.cluster]# ip link show | grep ib 
 6: ib0: <BROADCAST,MULTICAST> mtu 4092 qdisc noop state DOWN qlen 256
     link/infiniband 80:00:00:48:fe:80:00:00:00:00:00:00:f4:52:14:03:00:7b:de:a1 brd 00:ff:ff:ff:ff:12:40:1b:ff:ff:00:00:00:00:00:00:ff:ff:ff:ff
 7: ib1: <BROADCAST,MULTICAST> mtu 4092 qdisc noop state DOWN qlen 256
@@ -42,7 +42,7 @@ At this point, after a reboot or manually adding the kernel module, your IB inte
 
 Let's find which ib interface has something plugged into it, look for "LinkUp". Notice that the "ip" command didn't know the state was up, but this utility does.
 ```
-[root@scout15.rustler]# ibstat | tail -n 20
+[root@node16.cluster]# ibstat | tail -n 20
         Port 1:
                 State: Initializing
                 Physical state: LinkUp
@@ -67,14 +67,14 @@ Let's find which ib interface has something plugged into it, look for "LinkUp". 
 
 Lets get the openib subnet manager running on the server we will be PXE booting from. If you already have a subnet manager running somewhere, you don't need to do this.
 ```
-[root@scout16.rustler]# yum install opensm
-[root@scout16.rustler]# service opensm start
-[root@scout16.rustler]# chkconfig opensm on
+[root@node16.cluster]# yum install opensm
+[root@node16.cluster]# service opensm start
+[root@node16.cluster]# chkconfig opensm on
 ```
 
 If everything is working, you will see State: Active where previously it was State: Initializing
 ```
-root@scout16.rustler]# ibstat | tail -n 20                                                                                                                                                                         
+root@node16.cluster]# ibstat | tail -n 20                                                                                                                                                                         
         Port 1:
                 State: Active
                 Physical state: LinkUp
@@ -99,12 +99,12 @@ root@scout16.rustler]# ibstat | tail -n 20
 
 Configure the interface network script with your desired ipv4 settings
 ```
-[root@scout16.rustler]# pwd
+[root@node16.cluster]# pwd
 /etc/sysconfig/network-scripts
-[root@scout16.rustler]# cat ifcfg-ib0 
+[root@node16.cluster]# cat ifcfg-ib0 
 DEVICE="ib0"
 BOOTPROTO="none"
-DHCP_HOSTNAME="scout16.rustler.tacc.utexas.edu"
+DHCP_HOSTNAME="node16.cluster.tacc.utexas.edu"
 HWADDR="80:00:00:48:FE:80:00:00:00:00:00:00:F4:52:14:03:00:7B:DE:A1"
 NM_CONTROLLED="no"
 ONBOOT="yes"
@@ -118,12 +118,12 @@ NETMASK="255.255.255.0"
 
 Bring up the interface
 ```
-[root@scout16.rustler]# ifup ib0
+[root@node16.cluster]# ifup ib0
 ```
 
 Verify we have IP on the IB interface
 ```
-[root@scout16.rustler]# ip addr show ib0
+[root@node16.cluster]# ip addr show ib0
 6: ib0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP qlen 256
     link/infiniband 80:00:00:48:fe:80:00:00:00:00:00:00:f4:52:14:03:00:7b:de:a1 brd 00:ff:ff:ff:ff:12:40:1b:ff:ff:00:00:00:00:00:00:ff:ff:ff:ff
     inet 192.168.99.99/24 brd 192.168.99.255 scope global ib0
@@ -136,16 +136,16 @@ At this point we should have an Infiniband interface with an IP address. Let's u
 What is the IP MAC address of the IB card? Good question, there are two ways to find it. You can simply start the FlexBoot rom and view the MAC address it uses on the console, or you can run mstflint command on the host. This command will let you set custom mac addresses too, which might be handy.
 
 ```
-[root@scout15.rustler]# yum install mstflint
+[root@node15.cluster]# yum install mstflint
 ```
 
 
 
 We also need to verify the firmware on the controller like this.
 ```
-[root@scout16.rustler]# lspci | grep Mella
+[root@node16.cluster]# lspci | grep Mella
 08:00.0 Network controller: Mellanox Technologies MT27500 Family [ConnectX-3]
-[root@scout16.rustler]# mstflint -d 08:00.0 q
+[root@node16.cluster]# mstflint -d 08:00.0 q
 Image type:      ConnectX
 FW Version:      2.31.5050
 Product Version: 02.31.50.50
@@ -167,7 +167,7 @@ FlexBoot-3.4.306_EN_4099.mrom
 
 Burn the rom
 ```
-[root@scout15.rustler]# mstflint -d 05:00.0 brom FlexBoot-3.4.306_IB_4099.mrom 
+[root@node15.cluster]# mstflint -d 05:00.0 brom FlexBoot-3.4.306_IB_4099.mrom 
 
     Current ROM info on flash: N/A
     New ROM info:              type=PXE  version=3.4.306 devid=4099 proto=IB
@@ -178,17 +178,17 @@ Restoring signature  - OK
 
 Now we have a IPoIB PXE enabled adapter, showing up as "FlexBoot" network bootable card in the BIOS. More good news, the default initrd and vmlinuz of CentIS6.5 includes the Infiniband drivers! Behold, during a fresh installation the InfiniBand device shows up and is able to get an IP address over DHCP:
 ```
-Oct  9 12:54:41 scout16.rustler.tacc.utexas.edu dhcpd: DHCPDISCOVER from  via ib0
-Oct  9 12:54:42 scout16.rustler.tacc.utexas.edu dhcpd: DHCPOFFER on 192.168.99.100 to  via ib0
-Oct  9 12:54:42 scout16.rustler.tacc.utexas.edu dhcpd: DHCPREQUEST for 192.168.99.100 (192.168.99.99) from  via ib0
-Oct  9 12:54:42 scout16.rustler.tacc.utexas.edu dhcpd: DHCPACK on 192.168.99.100 to  via ib0
+Oct  9 12:54:41 node16.cluster.tacc.utexas.edu dhcpd: DHCPDISCOVER from  via ib0
+Oct  9 12:54:42 node16.cluster.tacc.utexas.edu dhcpd: DHCPOFFER on 192.168.99.100 to  via ib0
+Oct  9 12:54:42 node16.cluster.tacc.utexas.edu dhcpd: DHCPREQUEST for 192.168.99.100 (192.168.99.99) from  via ib0
+Oct  9 12:54:42 node16.cluster.tacc.utexas.edu dhcpd: DHCPACK on 192.168.99.100 to  via ib0
 ```
 
 
 ```
-[root@node01.cluster]# yum --setopt=group_package_types=mandatory,default,optional groupinstall --downloadonly --downloaddir=/tmp/ibrpms "Infiniband"
+[root@node16.cluster]# yum --setopt=group_package_types=mandatory,default,optional groupinstall --downloadonly --downloaddir=/tmp/ibrpms "Infiniband"
 
-[root@node01.cluster]# for RPM in $(ls /tmp/ibrpms); do losf --yes addrpm /tmp/ibrpms/$RPM --alias=ib; done
+[root@node16.cluster]# for RPM in $(ls /tmp/ibrpms); do losf --yes addrpm /tmp/ibrpms/$RPM --alias=ib; done
 
 losf --yes addalias ib
 update
