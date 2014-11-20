@@ -60,7 +60,7 @@ srvadmin-xmlsup-7.4.0-4.24.1.el6.x86_64.rpm
 syscfg-4.4.0-4.50.1.el6.x86_64.rpm
 ```
 
-Here are some admittedly ambiguous commands to configure the BIOS, DRAC, and IPMI settings. More fine-grained documentation of this will be done eventually.
+Here are some admittedly ambiguous commands to configure the BIOS, DRAC, and IPMI settings. More fine-grained documentation of this will be done eventually. Also note that it includes a small script to set the LoM card's IP address's final octet to the same final octet of its compute IP address, just on a different subnet.
 ```
 # Get ready to do bios stuff
 /opt/dell/srvadmin/sbin/srvadmin-services.sh start
@@ -83,12 +83,12 @@ opt/dell/srvadmin/sbin/racadm config -g cfgIpmiLan -o cfgIpmiLanEnable 1
 /opt/dell/srvadmin/sbin/racadm config -g cfgIpmiSol -o cfgIpmiSolEnable 1
 /opt/dell/srvadmin/sbin/racadm config -g cfgIpmiSol -o cfgIpmiSolMinPrivilege 4
 /opt/dell/srvadmin/sbin/racadm config -g cfgIpmiSol -o cfgIpmiSolBaudRate 115200
-/usr/bin/ipmitool lan set 1 vlan id 612
-/usr/bin/ipmitool lan set 1 ipaddr 172.26.112.\$(ifconfig em1 | grep "inet addr:" | cut -d ":" -f 2 | cut -d " " -f 1 | cut -d "." -f 4)
+/usr/bin/ipmitool lan set 1 vlan id 1337
+/usr/bin/ipmitool lan set 1 ipaddr 192.168.100.\$(ifconfig em1 | grep "inet addr:" | cut -d ":" -f 2 | cut -d " " -f 1 | cut -d "." -f 4)
 /usr/bin/ipmitool lan set 1 netmask 255.255.255.0
-/usr/bin/ipmitool lan set 1 defgw ipaddr 172.26.112.254
+/usr/bin/ipmitool lan set 1 defgw ipaddr 192.168.100.1
 /usr/bin/ipmitool lan set 1 access on
-/usr/bin/ipmitool lan set 1 snmp rustlercom
+/usr/bin/ipmitool lan set 1 snmp clustercom
 /usr/bin/ipmitool user set password 2 passwordhere
 /opt/dell/srvadmin/sbin/srvadmin-services.sh stop
 ```
