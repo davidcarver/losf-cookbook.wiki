@@ -30,6 +30,7 @@
     * [Set directory permissions](https://github.com/hilmiller/learn-losf/wiki)
     * [Create a directory](https://github.com/hilmiller/learn-losf/wiki)
     * [Create File](https://github.com/hilmiller/losf-cookbook/wiki/Create-File)
+    * [Add A Group Of RPM](https://github.com/hilmiller/losf-cookbook/wiki/Add-A-Group-of-RPM)
     * [Share File With Nodetypes](https://github.com/hilmiller/losf-cookbook/wiki/Share-File-With-Nodetypes)
     * [Partially Modify File](https://github.com/hilmiller/losf-cookbook/wiki/Partially-Modify-File)
     * [Delete a file](https://github.com/hilmiller/learn-losf/wiki)
