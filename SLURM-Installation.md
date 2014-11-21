@@ -21,7 +21,7 @@ For this example, we will be using the master node as host for the job schedulin
 In config.cluster
 ```
 
-[Services/name]
+[Services]
 munge                           = on
 
 /etc/slurm/slurm.conf                   = yes
