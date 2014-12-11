@@ -15,7 +15,7 @@
     * [DNS Zone Authority](https://github.com/hilmiller/losf-cookbook/wiki/DNS-Zone-Authority)
     * [SLURM Installation](https://github.com/hilmiller/losf-cookbook/wiki/SLURM-Installation)
   * Node management
-    * [Parallel ssh](https://github.com/hilmiller/learn-losf/wiki)
+    * [Parallel ssh](https://github.com/hilmiller/losf-cookbook/wiki/Parallel-ssh)
     * [Create Node Type](https://github.com/hilmiller/losf-cookbook/wiki/Create-node-type)
     * [Create Node](https://github.com/hilmiller/losf-cookbook/wiki/Create-node)
     * [Remove a node](https://github.com/hilmiller/learn-losf/wiki)
