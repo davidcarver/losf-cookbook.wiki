@@ -1,33 +1,48 @@
 For this example, we will be using the master node as host for the job scheduling services of SLURM.
 
+Install some dependencies
 ```
-[root@master work_slurm]# yum groupinstall Development Tools
 [root@master work_slurm]# losf addpkg rpm-build readline-devel openssl-devel munge-devel munge-libs pam-devel munge
 [root@master work_slurm]# update
+```
+
+Download and build SLURM
+```
 [root@master work_slurm]# wget http://www.schedmd.com/download/latest/slurm-14.11.0.tar.bz2
 [root@master work_slurm]# rpmbuild -ta slurm-14.11.0.tar.bz2
 
-[root@master2 x86_64]# cd ~/rpmbuild/RPMS/x86_64/
-[root@master2 x86_64]# for rpm in $(ls ./); do losf addrpm $rpm; done
-[root@master2 x86_64]# update
+Install the slurm RPMS using losf
+```
+[root@master x86_64]# cd ~/rpmbuild/RPMS/x86_64/
+[root@master x86_64]# for rpm in $(ls ./); do losf addrpm $rpm; done
+[root@master x86_64]# update
+``
 
-
-[root@master2 x86_64]# create-munge-key 
-[root@master2 x86_64]# service munge restart
-
-
-
-
-In config.cluster
+Create the munge key and test to see if slurm service starts
+```
+[root@master x86_64]# create-munge-key 
+[root@master x86_64]# service munge restart
 ```
 
-[Services]
-munge                           = on
+Configure slurm, where it lives in losf
+```
+/admin/losf/config/const_files/discovery/master/slurm.conf
+```
 
-/etc/slurm/slurm.conf                   = yes
+In config.cluster, tell losf to sync files
+```
+[ConfigFiles]
+# SLURM
+/etc/slurm/slurm.conf           = yes
 /etc/munge/munge.key            = yes
+```
 
-
-
+In config.cluster, start services
+```
+[Services]
+rsyslog         = on
+ntpdate         = on
+munge           = on
+slurm           = on
 ```
 
