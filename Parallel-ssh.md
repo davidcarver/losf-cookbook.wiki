@@ -28,7 +28,7 @@ scout02  12:22:43 up 24 days, 23:34,  0 users,  load average: 0.41, 0.40, 0.40
 scout03  12:22:43 up 24 days, 23:34,  0 users,  load average: 0.41, 0.40, 0.39
 scout04  12:22:43 up 24 days, 23:36,  0 users,  load average: 0.45, 0.42, 0.41
 scout05  12:22:43 up 24 days, 23:31,  0 users,  load average: 0.36, 0.40, 0.38
-``
+```
 
 However, be careful. Selecting hosts isn't very graceful. You can only specify a single range of 0-9 per digit, so don't do the following and expect to get scout01 through scout15. Instead you will get.
 ```
