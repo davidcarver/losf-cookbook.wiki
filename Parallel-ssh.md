@@ -55,7 +55,7 @@ scout04:  12:24:56 up 24 days, 23:38,  0 users,  load average: 0.49, 0.44, 0.41
 scout03:  12:24:56 up 24 days, 23:36,  0 users,  load average: 0.41, 0.41, 0.39
 scout02:  12:24:56 up 24 days, 23:36,  0 users,  load average: 0.41, 0.39, 0.38
 scout05:  12:24:56 up 24 days, 23:33,  0 users,  load average: 0.43, 0.41, 0.38
-``
+```
 
 Or for running on all scout nodes
 ```
