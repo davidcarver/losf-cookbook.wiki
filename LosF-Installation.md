@@ -1,6 +1,6 @@
 Install some dependencies of LosF
 ```
-[root@master ~]# yum install git yum perl-Log-Log4perl yum-plugin-downloadonly perl-Config-IniFiles
+[root@master ~]# yum install git perl-Env perl-Log-Log4perl yum-plugin-downloadonly perl-Config-IniFiles
 ```
 Install LosF, /admin is the normal location for this.
 ```
