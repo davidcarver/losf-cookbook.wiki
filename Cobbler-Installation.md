@@ -7,7 +7,7 @@ rpm -i http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
 
 Install some things we will need for cobbler
 ```
-yum -y install cobbler httpd wget bind dhcp
+yum -y install cobbler httpd wget bind dhcp xinetd
 ```
 
 Configure cobbler server address in /etc/cobbler/settings
