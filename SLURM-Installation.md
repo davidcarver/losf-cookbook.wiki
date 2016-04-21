@@ -2,7 +2,7 @@ For this example, we will be using the master node as host for the job schedulin
 
 Install some dependencies
 ```
-[root@master work_slurm]# losf addpkg rpm-build readline-devel openssl-devel munge-devel munge-libs pam-devel munge
+[root@master work_slurm]# losf addpkg rpm-build readline-devel openssl-devel munge-devel munge-libs pam-devel munge perl-ExtUtils-MakeMaker
 [root@master work_slurm]# update
 ```
 
