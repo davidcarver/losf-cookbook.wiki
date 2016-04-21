@@ -17,7 +17,7 @@ Install the slurm RPMS using losf
 [root@master x86_64]# cd ~/rpmbuild/RPMS/x86_64/
 [root@master x86_64]# for rpm in $(ls ./); do losf addrpm $rpm; done
 [root@master x86_64]# update
-``
+```
 
 Create the munge key and test to see if slurm service starts
 ```
@@ -27,10 +27,11 @@ Create the munge key and test to see if slurm service starts
 
 Configure slurm, where it lives in losf
 ```
-/admin/losf/config/const_files/discovery/master/slurm.conf
+cp /etc/slurm/slurm.conf.example /admin/losf/config/const_files/discovery/master/slurm.conf
+vim /admin/losf/config/const_files/discovery/master/slurm.conf #change at least ClusterName= and ControlMachine=
 ```
 
-In config.cluster, tell losf to sync files
+In /admin/losf/config/config.[cluster name], tell losf to sync files
 ```
 [ConfigFiles]
 # SLURM
@@ -38,12 +39,25 @@ In config.cluster, tell losf to sync files
 /etc/munge/munge.key            = yes
 ```
 
-In config.cluster, start services
+In /admin/losf/config/config.[cluster name], start services
 ```
 [Services]
-rsyslog         = on
-ntpdate         = on
 munge           = on
 slurm           = on
 ```
 
+Scheduling jobs on clusters requires that system clocks are synchronised - this optional step for setting up ntp is strongly recommended
+```
+losf addpkg ntpdate
+```
+
+In /admin/losf/config/config.[cluster name]
+```
+[Services]
+ntpdate         = on
+```
+
+Update to implement both changes
+```
+update
+```
