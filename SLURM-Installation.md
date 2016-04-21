@@ -48,7 +48,7 @@ slurm           = on
 
 Scheduling jobs on clusters requires that system clocks are synchronised - this optional step for setting up ntp is strongly recommended
 ```
-losf addpkg ntpdate
+losf addpkg ntp
 ```
 
 In /admin/losf/config/config.[cluster name] append ntp to the list of services
@@ -56,7 +56,7 @@ In /admin/losf/config/config.[cluster name] append ntp to the list of services
 [Services]
 munge           = on
 slurm           = on
-ntp             = on
+ntpd            = on
 ```
 
 Update to implement both changes
