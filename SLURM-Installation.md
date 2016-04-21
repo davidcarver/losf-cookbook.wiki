@@ -51,9 +51,11 @@ Scheduling jobs on clusters requires that system clocks are synchronised - this 
 losf addpkg ntpdate
 ```
 
-In /admin/losf/config/config.[cluster name]
+In /admin/losf/config/config.[cluster name] append ntpdate to whatever is already there
 ```
 [Services]
+_munge           = on_
+_slurm           = on_
 ntpdate         = on
 ```
 
