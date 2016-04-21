@@ -10,6 +10,7 @@ Download and build SLURM
 ```
 [root@master work_slurm]# wget http://www.schedmd.com/download/latest/slurm-14.11.0.tar.bz2
 [root@master work_slurm]# rpmbuild -ta slurm-14.11.0.tar.bz2
+```
 
 Install the slurm RPMS using losf
 ```
