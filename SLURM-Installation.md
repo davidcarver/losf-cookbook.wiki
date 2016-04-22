@@ -29,6 +29,7 @@ Configure slurm, where it lives in losf
 ```
 cp /etc/slurm/slurm.conf.example /admin/losf/config/const_files/discovery/master/slurm.conf
 vim /admin/losf/config/const_files/discovery/master/slurm.conf #change at least ClusterName= and ControlMachine=
+#(control machine should be ping-able)
 ```
 
 In /admin/losf/config/config.[cluster name], tell losf to sync files
