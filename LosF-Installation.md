@@ -1,7 +1,7 @@
 Install some dependencies of LosF
 ```
-#perl-Log-Log4perl requires EPEL
-[root@master ~]# yum install git perl-Env perl-Log-Log4perl yum-plugin-downloadonly perl-Config-IniFiles perl-Log-Message perl-Log-Log4perl 
+#perl-Log-Log4perl and perl-Config-IniFiles require EPEL
+[root@master ~]# yum install git perl-Env perl-Log-Log4perl yum-plugin-downloadonly perl-Config-IniFiles perl-Log-Message perl-Log-Log4perl perl-Config-IniFiles perl-Time-Piece
 ```
 Install LosF, /admin is the normal location for this.
 ```
