@@ -2,7 +2,9 @@ LosF both heavily relies on Cobbler and becomes a wrapper-script for replacing c
 
 Add the EPEL repository
 ```
-rpm -i http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
+yum install -y epel-release
+#or
+#rpm -i http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
 ```
 
 Required packages
