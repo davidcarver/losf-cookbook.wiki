@@ -5,26 +5,27 @@ Add the EPEL repository
 rpm -i http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
 ```
 
-Install some things we will need for cobbler
+Required packages
 ```
 yum -y install cobbler httpd wget bind dhcp xinetd
 ```
 
-Configure cobbler server address in /etc/cobbler/settings
-```
-server: 192.168.100.2
-```
-
-Configure cobbler to enable dns management in /etc/cobbler/settings
-```
-manage_dns: 1
-```
 Configure cobbler kickstart password in /etc/cobbler/settings
 ```
 # The simplest way to change the password is to run 
 # openssl passwd -1
 # and put the output between the "" below.
 default_password_crypted: "$1$mF86/UHC$WvcIcX2t6crBz2onWxyac."
+```
+
+Configure cobbler to enable dns management in /etc/cobbler/settings
+```
+manage_dns: 1
+```
+
+Configure cobbler server address in /etc/cobbler/settings
+```
+server: 192.168.100.2
 ```
 
 Configure cobbler to manage forward and reverse dns zones in /etc/cobbler/settings
