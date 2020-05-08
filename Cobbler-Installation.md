@@ -105,6 +105,11 @@ Create a distribution in Cobbler, in this example we are using 6 (rolling)
 There are a few ways to do this, rsync is probably the best in most situations
 ```
 [root@master ~]# cobbler import --path=rsync://ftp.utexas.edu/CentOS/6/os/x86_64/ --name=centos6 --arch=x86_64
+or
+[root@master ~]# wget http://ftp.utexas.edu/centos/6/isos/x86_64/CentOS-6-x86_64-DVD-2003.iso
+[root@master ~]# mkdir /mnt/dvd
+[root@master ~]# mount -o loop CentOS-6-x86_64-DVD-2003.iso /mnt/dev
+[root@master ~]# cobbler import --path=/mnt/dvd --name=centos6 --arch=x86_64
 ```
 
 Make a mirror for the main operating system, EPEL, updates, and extras.
